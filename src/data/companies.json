@@ -1,0 +1,599 @@
+[
+  {
+    "name": "Aepnus Technology",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Electrochemical technologies for sustainable manufacturing.",
+    "challenge": "The production of critical battery chemicals like lithium hydroxide relies on carbon-intensive, expensive, and rigid chemical processing methods.",
+    "solution": "Aepnus has developed a modular electrochemical platform that decarbonizes chemical production, reducing energy consumption and cost while enabling domestic synthesis.",
+    "product": "Modular electrolysis platform that converts 'waste' salts (like sodium sulfate) into valuable acids and bases for battery manufacturing. It lowers the cost of lithium processing.",
+    "people": "Lukas Hackl (CEO) and Bilen Akuzum (CTO). A team of expert electrochemists from Lawrence Berkeley National Lab.",
+    "market": "$100B+ Battery Chemical Market. As EV production scales, the demand for locally produced, green processing chemicals (Acid/Base) is becoming a bottleneck.",
+    "thesis": "Electrifying the chemical industry is the next frontier of decarbonization; Aepnus provides the platform to scale this transition.",
+    "tam": "$100B+ (Industrial Chemicals)",
+    "total_raised": "$10.6M",
+    "series": "Seed",
+    "backers": "Lowercarbon Capital, 776",
+    "location": "Oakland, CA",
+    "website": "https://aepnus.com"
+  },
+  {
+    "name": "Magrathea",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Magnesium metal production from seawater.",
+    "challenge": "Structural metal production (Steel, Aluminum) is responsible for ~10% of global emissions. Magnesium is lighter but hard to produce cleanly.",
+    "solution": "Magrathea produces carbon-neutral magnesium metal from seawater brines using a novel electrolytic process.",
+    "product": "Electrolytic technology to harvest magnesium metal from seawater and brine. The process is carbon-neutral and cheaper than the incumbent Pidgeon process dominated by China.",
+    "people": "Alex Grant (CEO) and Jacob Brown. Grant (ex-Lilac Solutions) is a thought leader in critical mineral extraction technology.",
+    "market": "Magnesium is the lightest structural metal, critical for lightweighting EVs and defense/aerospace. $6B+ market currently 90% controlled by China.",
+    "thesis": "Reinventing the structural metal supply chain with a lighter, cleaner alternative to aluminum.",
+    "tam": "$6B (Global Magnesium)",
+    "total_raised": "$10M",
+    "series": "Seed",
+    "backers": "Breakthrough Energy Ventures",
+    "location": "Oakland, CA",
+    "website": "https://magratheametals.com"
+  },
+  {
+    "name": "Phoenix Tailings",
+    "categories": [
+      "Material Synthesis",
+      "Circularity"
+    ],
+    "description": "Extracting rare earth metals from mining waste.",
+    "challenge": "Mining waste (tailings) is an environmental liability and contains vast amounts of unrecovered critical value.",
+    "solution": "Phoenix Tailings uses sustainable processing to harvest rare earths and other metals from waste streams with zero direct carbon emissions.",
+    "product": "Proprietary separation technology that harvests rare earths (Neodymium, Dysprosium) from bauxite residue and other industrial waste. Zero-waste, carbon-neutral mining.",
+    "people": "Nick Myers (CEO) and team. Founders built the first prototype in a Cambridge backyard, proving that mining doesn't need to be dirty.",
+    "market": "$10B+ market in 'Tailings Remediation' and critical minerals. Turning a liability (toxic sludge) into a strategic asset.",
+    "thesis": "Turning an environmental liability into a strategic asset for the critical mineral supply chain.",
+    "tam": "$10B+ (Rare Earth Metals)",
+    "total_raised": "$88.3M",
+    "series": "Series B",
+    "backers": "Valo Ventures, Techstars",
+    "location": "Woburn, MA",
+    "website": "https://phoenixtailings.com"
+  },
+  {
+    "name": "tozero",
+    "categories": [
+      "Circularity"
+    ],
+    "description": "Recycling materials from lithium-ion batteries.",
+    "challenge": "Recovering value from battery waste efficiently.",
+    "solution": "Innovative recycling processes to recover critical battery metals.",
+    "product": "Hydrometallurgical process to recover Lithium and Graphite from European battery waste. Closing the loop for the EU battery passport.",
+    "people": "Sarah Fleischer (CEO) and Dr. Ksenija Milicevic Neumann (CTO). Building the European champion for battery circularity.",
+    "market": "EU Battery Regulation mandates recycled content. Global Li-Ion Recycling market to reach ~$38B by 2030.",
+    "thesis": "Closing the loop on the battery supply chain.",
+    "tam": "$38B (EU Battery Materials)",
+    "total_raised": "$15.4M",
+    "series": "Seed",
+    "backers": "Atlantic Labs, GIC, Honda",
+    "location": "Munich, Germany",
+    "website": "https://tozero.solutions"
+  },
+  {
+    "name": "Curio",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Nuclear fuel recycling and energy production.",
+    "challenge": "Nuclear waste (SNF) is a massive liability, yet contains 96% reusable energy content. The US has no commercial recycling capability.",
+    "solution": "Curio is deploying NuCycle™, a compact, proliferation-resistant reprocessing technology to turn nuclear waste into new fuel.",
+    "product": "NuCycle™ facility. A chemical processing plant that separates transuranics from fission products, producing fuel for advanced reactors (Gen IV) and reducing waste toxicity.",
+    "people": "Ed McGinnis (CEO), former Acting Assistant Secretary for Nuclear Energy at DOE. Deep regulatory and technical expertise.",
+    "market": "$40B Global Nuclear Fuel market. As the world re-embraces nuclear (COP28 triple nuclear pledge), waste recycling becomes the critical enabling technology.",
+    "thesis": "Closing the nuclear fuel cycle is the key to unlocking the 'Nuclear Renaissance' and unlimited clean baseload power.",
+    "tam": "$40B (Nuclear Fuel Cycle)",
+    "total_raised": "$14.5M",
+    "series": "Series A",
+    "backers": "Syndicate 708, Hanwha",
+    "location": "Washington, DC",
+    "website": "https://curio.energy"
+  },
+  {
+    "name": "Cyclic Materials",
+    "categories": [
+      "Circularity"
+    ],
+    "description": "Recycling rare earth elements from magnets.",
+    "challenge": "Rare earth magnets (NdFeB) are essential for EVs and Wind, but are 100% imported and hard to recycle.",
+    "solution": "Cyclic Materials developed Mag-Cycle™, a proprietary process to recycle end-of-life magnets (from hard drives, MRI, EV motors) back into magnet-grade oxides.",
+    "product": "Mag-Cycle™ technology. It processes 'feedstock' (shredded e-waste) to isolate magnets, then chemically recycles them into mixed rare earth oxides (MREO).",
+    "people": "Ahmad Ghahreman (CEO), inventor of the core technology. Aims to build the 'Urban Mine' for critical minerals.",
+    "market": "Global Rare Earth Elements market to reach $15.8B by 2030. Recycling is the only way to quickly scale Western supply without 10-year mine permitting timelines.",
+    "thesis": "Creating a domestic supply of critical rare earths without opening a single new mine.",
+    "tam": "$15.8B (Rare Earth Elements)",
+    "total_raised": "$82.6M",
+    "series": "Series B",
+    "backers": "Energy Impact Partners, BMW i",
+    "location": "Kingston, ON",
+    "website": "https://cyclicmaterials.earth"
+  },
+  {
+    "name": "Ideon Technologies",
+    "categories": [
+      "Discovery"
+    ],
+    "description": "Cosmic-ray muon tomography for subsurface imaging.",
+    "challenge": "Traditional mineral exploration is imprecise, expensive, and invasive (lots of drilling with low hit rates).",
+    "solution": "Ideon uses muon tomography (x-rays from space) to map subsurface deposits with high precision, reducing drilling needs by 10x.",
+    "product": "A subsurface intelligence platform powered by cosmic-ray muons. Like a medical MRI for the Earth, it creates 3D density maps up to 1km deep to pinpoint critical mineral deposits.",
+    "people": "Gary Agnew (CEO) and co-founders who commercialized high-energy physics research to solve the mining industry's 'discovery crisis'.",
+    "market": "$10B+ exploration market. As surface deposits dry up, the ability to 'see' underground without drilling is the Holy Grail for critical mineral discovery.",
+    "thesis": "Transforming mineral discovery from a guessing game into a data-driven science.",
+    "tam": "$10B+ (Mineral Exploration)",
+    "total_raised": "$17M",
+    "series": "Series A",
+    "backers": "Playground Global",
+    "location": "Richmond, BC",
+    "website": "https://ideon.ai"
+  },
+  {
+    "name": "Princeton NuEnergy",
+    "categories": [
+      "Circularity"
+    ],
+    "description": "Direct recycling of lithium-ion batteries.",
+    "challenge": "Traditional battery recycling (pyro/hydrometallurgy) is energy-intensive and destroys the cathode structure.",
+    "solution": "PNE's direct recycling technology rejuvenates the cathode material without breaking it down to elements, saving cost and energy.",
+    "product": "LPAS™ (Low-Temperature Plasma-Assisted Separation) technology. Directly rejuvenates spent cathode materials to 99% purity, skipping the costly 'black mass' refining step.",
+    "people": "Dr. Chao Yan (CEO) and Dr. Xiaofang Yang (CTO). Spun out of Princeton University to industrialize direct recycling.",
+    "market": "Global Li-Ion Battery Recycling market ~$38B by 2030. PNE's process is 40% cheaper than hydro-met, enabling profitable recycling.",
+    "thesis": "The most efficient path to battery circularity: repairing the molecule rather than destroying and rebuilding it.",
+    "tam": "$38B (Battery Recycling)",
+    "total_raised": "$41.3M",
+    "series": "Series A",
+    "backers": "Honda, Wistron, Shell",
+    "location": "Bordentown, NJ",
+    "website": "https://pnecycle.com"
+  },
+  {
+    "name": "Last Energy",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Micro-modular nuclear power plants.",
+    "challenge": "Traditional nuclear projects are plagued by massive cost overruns and decade-long construction timelines.",
+    "solution": "A product-based approach to nuclear: factory-built, micro-modular power plants (PWR-20) that can be deployed in 24 months.",
+    "product": "PWR-20: A 20 MWe pressurized water reactor designed as a factory-manufactured product. Fully modular, air-cooled, and transportable, it bypasses the complexity of civil nuclear construction.",
+    "people": "Bret Kugelmass (CEO), a tech founder who pivoted to nuclear with a First Principles approach: reduce complexity to reduce cost.",
+    "market": "$1T+ industrial energy market. Data centers and heavy industry need reliable, zero-carbon baseload power that wind/solar cannot provide.",
+    "thesis": "Nuclear as a product, not a project. Unlocking distributed, baseload, zero-carbon industrial steam and power.",
+    "tam": "$1T+ (Global Power Gen)",
+    "total_raised": "$324M",
+    "series": "Series C",
+    "backers": "Gigafund, Founders Fund",
+    "location": "Washington, DC",
+    "website": "https://lastenergy.com"
+  },
+  {
+    "name": "Mitra Chem",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Iron-based cathode materials for batteries.",
+    "challenge": "The U.S. lacks domestic cathode capacity and relies on expensive, scarce Nickel/Cobalt chemistries.",
+    "solution": "Mitra Chem accelerates the development and mass production of cheap, iron-rich (LFP/LMFP) cathodes using AI-driven R&D.",
+    "product": "LFP (Lithium Iron Phosphate) and LMFP (Manganese-enriched) cathodes. Developed using an ML-powered acceleration platform that cuts R&D time by 90%.",
+    "people": "Vivas Kumar (CEO, ex-Tesla) and Dr. Chirranjeevi Gopal (CTO), backed by Prof. Will Chueh (Stanford).",
+    "market": "$80B Cathode market. Mitra is the first US-based LFP producer at scale, capitalizing on the Inflation Reduction Act's domestic content requirements.",
+    "thesis": "The missing link in the Western battery supply chain: affordable, scalable, domestic cathode active materials.",
+    "tam": "$80B (Cathode Materials)",
+    "total_raised": "$95.6M",
+    "series": "Series B",
+    "backers": "GM, Social Capital",
+    "location": "Mountain View, CA",
+    "website": "https://mitrachem.com"
+  },
+  {
+    "name": "Group14 Technologies",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Silicon-carbon composite materials for lithium-ion batteries.",
+    "challenge": "Graphite anodes limit battery energy density. Silicon is superior but swells/degrades. The market needs a drop-in solution.",
+    "solution": "SCC55™ is a silicon-carbon scaffold that enables stable silicon expansion, delivering significantly higher energy density than graphite.",
+    "product": "SCC55® (Silicon-Carbon Composite) is a drop-in anode material that replaces graphite, delivering 50% higher energy density and enabling extreme fast charging (XFC). It integrates into existing gigafactories.",
+    "people": "Rick Luebbe (CEO), Dr. Rick Costantino (CSO), and Dr. Aaron Feaver (CTO). A team of battery veterans who have successfully scaled from lab to commercial gigafactories.",
+    "market": "Addressable market of $100B+ for anode materials. Already partnered with Porsche and ATL, Group14 is enabling the next generation of high-performance EVs.",
+    "thesis": "Scalable, infrastructure-compatible material science that accelerates the cost-performance curve of electrification.",
+    "tam": "$100B+ (Li-ion Market)",
+    "total_raised": "$1.1B",
+    "series": "Series D",
+    "backers": "Porsche, Microsoft, SK",
+    "location": "Woodinville, WA",
+    "website": "https://group14.technology"
+  },
+  {
+    "name": "Niron Magnetics",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Clean earth-abundant permanent magnets.",
+    "challenge": "Permanent magnets (essential for motors) rely on rare earths, which have a fragile and monopolized supply chain.",
+    "solution": "Niron developed the Clean Earth Magnet® using Iron Nitride, completely eliminating the need for rare earth elements.",
+    "product": "Clean Earth Magnet®: The world's first commercially viable Iron Nitride (Fe16N2) magnet. Higher magnetic flux than Neodymium, but made from common iron and nitrogen.",
+    "people": "Frank Thibodeau and Prof. Jian Ping Wang (Univ. of Minnesota). A breakthrough in material science 30 years in the making.",
+    "market": "Global Permanent Magnet market projected to reach ~$88B by 2030. Niron unlocks a supply-chain-free magnet for mass-market EVs.",
+    "thesis": "A fundamental material breakthrough that breaks the rare-earth stranglehold on electrification.",
+    "tam": "$88B (Magnetic Materials)",
+    "total_raised": "$107M",
+    "series": "Series D",
+    "backers": "GM, Stellantis, Volvo",
+    "location": "Minneapolis, MN",
+    "website": "https://nironmagnetics.com"
+  },
+  {
+    "name": "Redwood Materials",
+    "categories": [
+      "Circularity",
+      "Material Synthesis"
+    ],
+    "description": "Circular supply chain for lithium-ion batteries.",
+    "challenge": "Battery raw material scarcity limits EV growth.",
+    "solution": "Creating a closed-loop domestic supply chain by recycling end-of-life batteries to recover critical minerals.",
+    "product": "Anode Copper Foil and Cathode Active Materials (CAM). Produced from recycled batteries with 80% lower CO2 emissions than mined metals.",
+    "people": "JB Straubel (CEO), co-founder and former CTO of Tesla. The architect of the modern EV battery industry.",
+    "market": "$100B+ Circular Supply Chain. Redwood is positioning itself as the 'mining major' of the closed-loop economy, supplying CAM to Panasonic and Toyota.",
+    "thesis": "Building the 'mining' company of the future, where the mine is the installed base of batteries.",
+    "tam": "$100B+ (Battery Supply Chain)",
+    "total_raised": "$4.17B",
+    "series": "Series E",
+    "backers": "T. Rowe Price, Goldman Sachs",
+    "location": "Carson City, NV",
+    "website": "https://redwoodmaterials.com"
+  },
+  {
+    "name": "Sila Nanotechnologies",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Silicon anode battery materials.",
+    "challenge": "Graphite anodes restrict battery range and performance.",
+    "solution": "Titan Silicon anode material replaces graphite, boosting energy density by 20%+.",
+    "product": "Titan Silicon™: A nano-composite silicon anode powder. Drop-in replacement for graphite that boosts range by 20% without swelling issues.",
+    "people": "Gene Berdichevsky (CEO, ex-Tesla Roadster battery lead) and Gleb Yushin (CTO).",
+    "market": "Powering the Mercedes G-Class and consumer electronics. The premium EV market requires silicon to break the 400-mile range barrier.",
+    "thesis": "A drop-in innovation improving unit economics for the entire battery ecosystem.",
+    "tam": "$100B+ (EV Batteries)",
+    "total_raised": "$1.31B",
+    "series": "Series G",
+    "backers": "Coatue, Daimler, 8VC",
+    "location": "Alameda, CA",
+    "website": "https://silanano.com"
+  },
+  {
+    "name": "Bedrock Energy",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Geothermal heating and cooling infrastructure.",
+    "challenge": "Decarbonizing building heating and cooling is expensive and complex.",
+    "solution": "Bedrock Energy provides efficient, resilient geothermal systems using proprietary drilling technology.",
+    "product": "End-to-end geothermal project delivery with automated drilling and borehole design.",
+    "people": "Joselyn Lai (CEO), Silviu Livescu (CTO).",
+    "market": "Massive market for building decarbonization and energy efficiency.",
+    "thesis": "Making geothermal accessible and scalable for the built environment.",
+    "tam": "$100B+ (Geothermal HVAC)",
+    "total_raised": "$20.5M",
+    "series": "Series A",
+    "backers": "Titanium Ventures, Overture Climate VC",
+    "location": "Austin, TX",
+    "website": "https://bedrockenergy.com"
+  },
+  {
+    "name": "H3X",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "High-power density electric propulsion systems.",
+    "challenge": "Electric aviation requires motors with significantly higher power density than currently available.",
+    "solution": "H3X develops integrated motor drives that are ultra-light and efficient.",
+    "product": "HPDM-250 and other high-performance electric motor drives for aerospace.",
+    "people": "Jason Sylvestre (CEO).",
+    "market": "Electric aviation and advanced air mobility.",
+    "thesis": "Enabling the electrification of flight with superior propulsion technology.",
+    "tam": "$100B+ (Electric Aviation)",
+    "total_raised": "$24.3M",
+    "series": "Series A",
+    "backers": "Infinite Capital, Lockheed Martin Ventures",
+    "location": "Louisville, CO",
+    "website": "https://www.h3x.tech"
+  },
+  {
+    "name": "Interlune",
+    "categories": [
+      "Discovery"
+    ],
+    "description": "Harvesting natural resources from space.",
+    "challenge": "Critical isotopes like Helium-3 are scarce on Earth but abundant on the Moon.",
+    "solution": "Interlune is developing technology to extract and transport lunar resources.",
+    "product": "Lunar harvesters for Helium-3 and other strategic materials.",
+    "people": "Robert Meyerson (CEO), Harrison Schmitt (Former Astronaut).",
+    "market": "Space resources for quantum computing, fusion, and medical imaging.",
+    "thesis": "Unlocking the wealth of the solar system for Earth's benefit.",
+    "tam": "Trillion+ (Space Resources)",
+    "total_raised": "$20.0M",
+    "series": "Seed",
+    "backers": "Seven Seven Six, Aurelia Foundry",
+    "location": "Seattle, WA",
+    "website": "https://www.interlune.space"
+  },
+  {
+    "name": "MacroCycle",
+    "categories": [
+      "Circularity"
+    ],
+    "description": "Zero-carbon plastic upcycling technology.",
+    "challenge": "Plastic recycling is energy-intensive and often results in down-cycling.",
+    "solution": "MacroCycle uses a novel chemical process to upcycle plastics with zero carbon emissions.",
+    "product": "Virgin-quality recycled plastics from PET and polyester waste.",
+    "people": "Stwart Peña Feliz (CEO).",
+    "market": "Global plastics market seeking sustainable circular solutions.",
+    "thesis": "True circularity for plastics without the green premium.",
+    "tam": "Global Plastics",
+    "total_raised": "$7.0M",
+    "series": "Seed",
+    "backers": "Clean Energy Ventures, Volta Circle",
+    "location": "Cambridge, MA",
+    "website": "https://www.macrocycle.tech"
+  },
+  {
+    "name": "Mantel Capture",
+    "categories": [
+      "Energy Infrastructure",
+      "Circularity"
+    ],
+    "description": "High-temperature carbon capture technology.",
+    "challenge": "Industrial carbon capture is often too costly and energy-inefficient.",
+    "solution": "Mantel uses molten salts to capture CO2 at high temperatures with high efficiency.",
+    "product": "Molten salt carbon capture systems for heavy industry.",
+    "people": "Cameron Halliday (CEO).",
+    "market": "Decarbonizing heavy industries like cement and steel.",
+    "thesis": "rendering carbon capture economically viable for hard-to-abate sectors.",
+    "tam": "Industrial Carbon Capture",
+    "total_raised": "$32.1M",
+    "series": "Series A",
+    "backers": "Shell Ventures, Eni Next",
+    "location": "Cambridge, MA",
+    "website": "https://www.mantelcapture.com"
+  },
+  {
+    "name": "Marathon Fusion",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Fuel processing technology for fusion power.",
+    "challenge": "Fusion fuel cycles are complex and critical for commercial fusion energy.",
+    "solution": "Marathon Fusion builds metal foil pumps and fuel processing systems.",
+    "product": "Tritium processing and pumping technology.",
+    "people": "Kyle Schiller (CEO).",
+    "market": "Enabling technology for the burgeoning fusion energy industry.",
+    "thesis": "The picks and shovels for the fusion energy revolution.",
+    "tam": "Fusion Energy Supply Chain",
+    "total_raised": "$5.1M",
+    "series": "Seed",
+    "backers": "1517 Fund, Anglo American",
+    "location": "San Francisco, CA",
+    "website": "https://www.marathonfusion.com"
+  },
+  {
+    "name": "Molten Industries",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Methane pyrolysis for clean hydrogen and graphite.",
+    "challenge": "Hydrogen production is carbon-intensive; graphite is supply-constrained.",
+    "solution": "Molten Industries converts methane into clean hydrogen and solid carbon (graphite).",
+    "product": "Methane pyrolysis reactors producing CO2-free hydrogen and graphite.",
+    "people": "Kevin Bush (CEO).",
+    "market": "Decarbonizing hydrogen and supplying battery-grade graphite.",
+    "thesis": "Two critical materials from one clean process.",
+    "tam": "Hydrogen & Graphite",
+    "total_raised": "$27.5M",
+    "series": "Series A",
+    "backers": "Breakthrough Energy, Union Square Ventures",
+    "location": "Oakland, CA",
+    "website": "https://www.moltenindustries.com"
+  },
+  {
+    "name": "Noon Energy",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Carbon-oxygen battery for long-duration storage.",
+    "challenge": "Long-duration energy storage is needed to balance renewable grids.",
+    "solution": "Noon Energy develops a low-cost, carbon-oxygen battery technology.",
+    "product": "Long-duration stationary energy storage systems.",
+    "people": "Christopher Graves (CEO).",
+    "market": "Grid-scale energy storage for intermittent renewables.",
+    "thesis": "Storing renewable energy using abundant, low-cost materials.",
+    "tam": "Grid Storage",
+    "total_raised": "$63.9M",
+    "series": "Series A",
+    "backers": "Aramco Ventures, Clean Energy Ventures",
+    "location": "Palo Alto, CA",
+    "website": "https://www.noon.energy"
+  },
+  {
+    "name": "Peak Energy",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Low-cost sodium-ion battery storage.",
+    "challenge": "Lithium-ion is expensive and supply-constrained for stationary storage.",
+    "solution": "Peak Energy commercializes sodium-ion batteries for grid-scale applications.",
+    "product": "Sodium-ion battery energy storage systems.",
+    "people": "Landon Mossburg (CEO).",
+    "market": "Cost-effective grid storage.",
+    "thesis": "Sodium-ion is the scalable solution for stationary energy storage.",
+    "tam": "Grid Storage",
+    "total_raised": "$65.0M",
+    "series": "Series A",
+    "backers": "Xora Innovation, Eclipse Ventures",
+    "location": "Denver, CO",
+    "website": "https://www.peakenergy.com"
+  },
+  {
+    "name": "Transmutex",
+    "categories": [
+      "Energy Infrastructure",
+      "Circularity"
+    ],
+    "description": "Subcritical nuclear energy and waste transmutation.",
+    "challenge": "Nuclear waste storage and safety concerns limit nuclear expansion.",
+    "solution": "Transmutex uses particle accelerators to transmute nuclear waste into energy.",
+    "product": "Subcritical transmutation systems reducing waste radiotoxicity.",
+    "people": "Franklin Servan-Schreiber (CEO).",
+    "market": "Nuclear energy and waste management.",
+    "thesis": "Solving the nuclear waste problem while generating clean power.",
+    "tam": "Nuclear Waste & Energy",
+    "total_raised": "$45.7M",
+    "series": "Series A",
+    "backers": "Union Square Ventures, Steel Atlas",
+    "location": "Geneva, Switzerland",
+    "website": "https://www.transmutex.com"
+  },
+  {
+    "name": "Tynt",
+    "categories": [
+      "Material Synthesis",
+      "Energy Infrastructure"
+    ],
+    "description": "Dynamic smart windows for energy efficiency.",
+    "challenge": "Traditional windows cause significant energy loss in buildings.",
+    "solution": "Tynt develops reversible metal electrodeposition technology for smart windows.",
+    "product": "Dynamic tinting windows that control light and heat.",
+    "people": "Ameen Saafir (CEO).",
+    "market": "Building energy efficiency and smart glass.",
+    "thesis": "Transforming windows from energy liabilities to dynamic assets.",
+    "tam": "Smart Glass",
+    "total_raised": "$16.8M",
+    "series": "Seed",
+    "backers": "PRIME Coalition, Azolla Ventures",
+    "location": "Boulder, CO",
+    "website": "https://www.tynt.io"
+  },
+  {
+    "name": "Carbion",
+    "categories": [
+      "Material Synthesis",
+      "Circularity"
+    ],
+    "description": "Biomass-to-graphite thermochemical platform.",
+    "challenge": "Battery-grade graphite is supply-constrained and carbon-intensive to produce.",
+    "solution": "Carbion produces low-cost, battery-grade graphite from abundant biomass resources.",
+    "product": "Sustainable graphite for lithium-ion battery anodes.",
+    "people": "Omer Caylan (CTO), Yang Zhong (CEO).",
+    "market": "EV battery supply chain and critical minerals.",
+    "thesis": "Securing a domestic, sustainable supply of graphite for the energy transition.",
+    "tam": "Graphite Anode Market",
+    "total_raised": "$0.03M",
+    "series": "Pre-Seed",
+    "backers": "Forest Business Accelerator",
+    "location": "Brooklyn, NY",
+    "website": "https://www.carbion.webflow.io"
+  },
+  {
+    "name": "Equatic",
+    "categories": [
+      "Circularity",
+      "Energy Infrastructure"
+    ],
+    "description": "Ocean-based carbon removal and hydrogen production.",
+    "challenge": "Atmospheric CO2 removal is necessary but energy-intensive.",
+    "solution": "Equatic uses an electrolytic process to remove CO2 from seawater while producing green hydrogen.",
+    "product": "Carbon removal credits and green hydrogen.",
+    "people": "Gaurav Sant (Founder), Edward Sanders (CEO).",
+    "market": "Carbon removal (CDR) and green hydrogen markets.",
+    "thesis": "Leveraging the ocean's scale for gigaton-scale carbon removal.",
+    "tam": "Carbon Removal & Hydrogen",
+    "total_raised": "$17.8M",
+    "series": "Series A",
+    "backers": "Temasek Trust, Kibo Invest",
+    "location": "Torrance, CA",
+    "website": "https://www.equatic.tech"
+  },
+  {
+    "name": "Impossible Metals",
+    "categories": [
+      "Discovery",
+      "Material Synthesis"
+    ],
+    "description": "Sustainable underwater robotic mining.",
+    "challenge": "Seabed mining for battery metals traditionally destroys marine habitats.",
+    "solution": "Impossible Metals uses hovering underwater robots to selectively harvest nodules without disturbing the seabed.",
+    "product": "Autonomous underwater vehicles (AUVs) for selective harvesting.",
+    "people": "Oliver Gunasekara (CEO).",
+    "market": "Critical battery metals (nickel, cobalt, copper, manganese).",
+    "thesis": "Unlocking seabed resources without the environmental cost of dredging.",
+    "tam": "Seabed Mining",
+    "total_raised": "$10.6M",
+    "series": "Seed",
+    "backers": "IPO CLUB, Justin Hamilton",
+    "location": "San Jose, CA",
+    "website": "https://impossiblemetals.com"
+  },
+  {
+    "name": "Skyven Technologies",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Industrial steam and waste heat recovery.",
+    "challenge": "Industrial heat is a major source of emissions and waste.",
+    "solution": "Skyven decarbonizes industrial process heat by recovering waste heat and upgrading it to useful steam.",
+    "product": "Arcturus industrial steam-generating heat pumps.",
+    "people": "Arun Gupta (CEO).",
+    "market": "Industrial process heat decarbonization.",
+    "thesis": "Decarbonizing industry by recycling thermal energy.",
+    "tam": "Industrial Heat",
+    "total_raised": "$10.0M",
+    "series": "Series A",
+    "backers": "Voyager, Krammer",
+    "location": "Farmers Branch, TX",
+    "website": "https://www.skyven.co"
+  },
+  {
+    "name": "Type One Energy",
+    "categories": [
+      "Energy Infrastructure"
+    ],
+    "description": "Stellarator fusion energy systems.",
+    "challenge": "Fusion energy needs to be continuous and stable for grid baseload.",
+    "solution": "Type One Energy builds stellarators, a type of fusion reactor that is inherently steady-state.",
+    "product": "Fusion Pilot Plant based on stellarator technology.",
+    "people": "Christofer Mowry (CEO).",
+    "market": "Baseload clean power generation.",
+    "thesis": "Stellarators offer a lower-risk path to commercial fusion energy.",
+    "tam": "Global Electricity",
+    "total_raised": "$169.4M",
+    "series": "Series B",
+    "backers": "Breakthrough Energy, TDK Ventures",
+    "location": "Knoxville, TN",
+    "website": "https://www.typeoneenergy.com"
+  },
+  {
+    "name": "Volexion",
+    "categories": [
+      "Material Synthesis"
+    ],
+    "description": "Graphene coating for battery cathodes.",
+    "challenge": "Li-ion batteries degrade over time and have limited energy density.",
+    "solution": "Volexion's graphene coating protects cathodes, increasing cycle life and energy density.",
+    "product": "Drop-in graphene coating for cathode materials.",
+    "people": "Damien Despinoy (COO), Mark Hersam (CSO).",
+    "market": "Lithium-ion battery manufacturing.",
+    "thesis": "Enhancing battery performance with a scalable material innovation.",
+    "tam": "Battery Materials",
+    "total_raised": "$5.1M",
+    "series": "Seed",
+    "backers": "Clean Energy Ventures, E8",
+    "location": "Evanston, IL",
+    "website": "https://www.volexion-inc.com"
+  }
+]
